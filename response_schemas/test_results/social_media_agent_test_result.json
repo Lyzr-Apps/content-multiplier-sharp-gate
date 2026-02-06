@@ -1,0 +1,53 @@
+{
+  "agent_name": "Social Media Agent",
+  "agent_id": "6985d807a839a4f8c5c95674",
+  "test_message": "Transform this blog about content consistency into a 5-tweet thread with hooks and hashtags. Voice: Professional\n\nBlog Content: \"In today's digital landscape, consistency trumps perfection. I've worked with hundreds of content creators, and the pattern is clear: those who publish regularly, even imperfectly, outperform perfectionists who publish sporadically.\n\nWhy does this work? Three reasons:\n\nFirst, algorithms favor consistency. Every platform from YouTube to LinkedIn rewards regular posting with better distribution. When you establish a publishing rhythm, the algorithm learns to promote your content more effectively.\n\nSecond, consistency builds trust. Your audience knows when to expect your content. This reliability transforms casual readers into loyal followers who actively seek out your work.\n\nThird, volume creates compound growth. Each piece of content is a searchable asset. Ten average posts reach more people than two perfect ones. More content means more opportunities for discovery, sharing, and conversion.\"",
+  "expected_purpose": "sub-agent - creates Twitter/X thread snippets",
+  "timestamp": "2026-02-06T12:05:09.873052",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "tweets": [
+        {
+          "tweet_number": 1,
+          "content": "In the digital world, consistency beats perfection every time. Regular content creators don\u2019t just stay visible\u2014they drive results, outperforming those who only post when things are 'perfect.' Here\u2019s why consistency is your edge. #ContentStrategy",
+          "character_count": 244
+        },
+        {
+          "tweet_number": 2,
+          "content": "Algorithms reward consistency. Platforms like YouTube and LinkedIn promote content from creators who show up on schedule. A regular publishing rhythm = greater reach, every time. #SocialMedia #DigitalMarketing",
+          "character_count": 197
+        },
+        {
+          "tweet_number": 3,
+          "content": "Consistency isn\u2019t just for the bots\u2014it\u2019s for your audience. Reliable content schedules build trust. Readers become loyal followers when they know when and where to find your work.",
+          "character_count": 180
+        },
+        {
+          "tweet_number": 4,
+          "content": "Volume compounds your growth. Ten average posts generate more reach, shares, and conversions than two flawless ones. Each piece of content is a searchable, discoverable asset. #GrowthHacking",
+          "character_count": 181
+        },
+        {
+          "tweet_number": 5,
+          "content": "Ready to amplify your impact? Prioritize consistency over perfection. Start showing up regularly\u2014your audience and the algorithms are waiting!",
+          "character_count": 130
+        }
+      ],
+      "hashtags_used": [
+        "#ContentStrategy",
+        "#SocialMedia",
+        "#DigitalMarketing",
+        "#GrowthHacking"
+      ],
+      "voice_tone_applied": "professional"
+    },
+    "metadata": {
+      "agent_name": "Social Media Agent",
+      "timestamp": "2024-06-05T21:21:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"tweets\": [\n      {\n        \"tweet_number\": 1,\n        \"content\": \"In the digital world, consistency beats perfection every time. Regular content creators don\u2019t just stay visible\u2014they drive results, outperforming those who only post when things are 'perfect.' Here\u2019s why consistency is your edge. #ContentStrategy\",\n        \"character_count\": 244\n      },\n      {\n        \"tweet_number\": 2,\n        \"content\": \"Algorithms reward consistency. Platforms like YouTube and LinkedIn promote content from creators who show up on schedule. A regular publishing rhythm = greater reach, every time. #SocialMedia #DigitalMarketing\",\n        \"character_count\": 197\n      },\n      {\n        \"tweet_number\": 3,\n        \"content\": \"Consistency isn\u2019t just for the bots\u2014it\u2019s for your audience. Reliable content schedules build trust. Readers become loyal followers when they know when and where to find your work.\",\n        \"character_count\": 180\n      },\n      {\n        \"tweet_number\": 4,\n        \"content\": \"Volume compounds your growth. Ten average posts generate more reach, shares, and conversions than two flawless ones. Each piece of content is a searchable, discoverable asset. #GrowthHacking\",\n        \"character_count\": 181\n      },\n      {\n        \"tweet_number\": 5,\n        \"content\": \"Ready to amplify your impact? Prioritize consistency over perfection. Start showing up regularly\u2014your audience and the algorithms are waiting!\",\n        \"character_count\": 130\n      }\n    ],\n    \"hashtags_used\": [\n      \"#ContentStrategy\",\n      \"#SocialMedia\",\n      \"#DigitalMarketing\",\n      \"#GrowthHacking\"\n    ],\n    \"voice_tone_applied\": \"professional\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Social Media Agent\",\n    \"timestamp\": \"2024-06-05T21:21:00Z\"\n  }\n}"
+}

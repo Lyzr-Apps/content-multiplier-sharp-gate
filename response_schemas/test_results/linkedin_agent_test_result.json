@@ -1,0 +1,30 @@
+{
+  "agent_name": "LinkedIn Agent",
+  "agent_id": "6985d838e4a384ee3e6c91e4",
+  "test_message": "Transform this blog about content consistency into a LinkedIn post with strong hook. Voice: Professional\n\nBlog Content: \"In today's digital landscape, consistency trumps perfection. I've worked with hundreds of content creators, and the pattern is clear: those who publish regularly, even imperfectly, outperform perfectionists who publish sporadically.\n\nWhy does this work? Three reasons:\n\nFirst, algorithms favor consistency. Every platform from YouTube to LinkedIn rewards regular posting with better distribution. When you establish a publishing rhythm, the algorithm learns to promote your content more effectively.\n\nSecond, consistency builds trust. Your audience knows when to expect your content. This reliability transforms casual readers into loyal followers who actively seek out your work.\n\nThird, volume creates compound growth. Each piece of content is a searchable asset. Ten average posts reach more people than two perfect ones. More content means more opportunities for discovery, sharing, and conversion.\n\nThe secret isn't creating more content faster - it's building sustainable systems. Batch your content creation, repurpose across platforms, and focus on ideas you can explore in multiple formats.\"",
+  "expected_purpose": "sub-agent - crafts LinkedIn posts",
+  "timestamp": "2026-02-06T12:05:45.887474",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "post_content": "Is perfection slowing down your content strategy?\n\nIn today\u2019s digital landscape, consistency isn't just important\u2014it\u2019s the key differentiator. \n\nAcross hundreds of content creators, one truth stands out: those who show up regularly\u2014even with imperfect posts\u2014consistently outperform the perfectionists who publish sporadically.\n\nWhy does consistency make such a difference?\n\n1\ufe0f\u20e3 Algorithms reward you. Platforms like LinkedIn and YouTube give better distribution to those who maintain a steady publishing rhythm. The more predictable you are, the more the algorithm works in your favor.\n\n2\ufe0f\u20e3 Trust is built over time. Your audience comes to rely on your cadence. When people know what to expect, they\u2019re more likely to become loyal advocates\u2014not just passive readers.\n\n3\ufe0f\u20e3 Volume fuels growth. Each post is a discoverable asset. Ten good posts will accomplish more than two \"perfect\" ones. More content means more opportunities for engagement, sharing, and ultimately, conversions.\n\nBut here\u2019s the secret: consistency doesn\u2019t mean churning out content without purpose. It means building sustainable systems.\n\nBatch your creation process. Repurpose strong ideas across multiple channels. Focus on core topics you can revisit and expand, maximizing both efficiency and reach.\n\nThe takeaway: Consistent, strategic output creates momentum that perfection alone can\u2019t match.\n\nHow are you building consistency into your content approach this year?\n\n#ContentStrategy #DigitalMarketing #B2B #ContentConsistency",
+      "character_count": 1356,
+      "hook": "Is perfection slowing down your content strategy?\n\nIn today\u2019s digital landscape, consistency isn't just important\u2014it\u2019s the key differentiator.",
+      "hashtags": [
+        "#ContentStrategy",
+        "#DigitalMarketing",
+        "#B2B",
+        "#ContentConsistency"
+      ],
+      "call_to_action": "How are you building consistency into your content approach this year?",
+      "voice_tone_applied": "Professional"
+    },
+    "metadata": {
+      "agent_name": "LinkedIn Agent",
+      "timestamp": "2024-06-19T12:04:33Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"post_content\": \"Is perfection slowing down your content strategy?\\n\\nIn today\u2019s digital landscape, consistency isn't just important\u2014it\u2019s the key differentiator. \\n\\nAcross hundreds of content creators, one truth stands out: those who show up regularly\u2014even with imperfect posts\u2014consistently outperform the perfectionists who publish sporadically.\\n\\nWhy does consistency make such a difference?\\n\\n1\ufe0f\u20e3 Algorithms reward you. Platforms like LinkedIn and YouTube give better distribution to those who maintain a steady publishing rhythm. The more predictable you are, the more the algorithm works in your favor.\\n\\n2\ufe0f\u20e3 Trust is built over time. Your audience comes to rely on your cadence. When people know what to expect, they\u2019re more likely to become loyal advocates\u2014not just passive readers.\\n\\n3\ufe0f\u20e3 Volume fuels growth. Each post is a discoverable asset. Ten good posts will accomplish more than two \\\"perfect\\\" ones. More content means more opportunities for engagement, sharing, and ultimately, conversions.\\n\\nBut here\u2019s the secret: consistency doesn\u2019t mean churning out content without purpose. It means building sustainable systems.\\n\\nBatch your creation process. Repurpose strong ideas across multiple channels. Focus on core topics you can revisit and expand, maximizing both efficiency and reach.\\n\\nThe takeaway: Consistent, strategic output creates momentum that perfection alone can\u2019t match.\\n\\nHow are you building consistency into your content approach this year?\\n\\n#ContentStrategy #DigitalMarketing #B2B #ContentConsistency\",\n    \"character_count\": 1356,\n    \"hook\": \"Is perfection slowing down your content strategy?\\n\\nIn today\u2019s digital landscape, consistency isn't just important\u2014it\u2019s the key differentiator.\",\n    \"hashtags\": [\n      \"#ContentStrategy\",\n      \"#DigitalMarketing\",\n      \"#B2B\",\n      \"#ContentConsistency\"\n    ],\n    \"call_to_action\": \"How are you building consistency into your content approach this year?\",\n    \"voice_tone_applied\": \"Professional\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"LinkedIn Agent\",\n    \"timestamp\": \"2024-06-19T12:04:33Z\"\n  }\n}"
+}

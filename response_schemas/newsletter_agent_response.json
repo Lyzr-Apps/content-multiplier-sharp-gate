@@ -1,0 +1,114 @@
+{
+  "agent_name": "Newsletter Agent",
+  "agent_id": "6985d81fe4a384ee3e6c91e3",
+  "agent_purpose": "newsletter_content",
+  "description": "Email newsletter generator with subject line, preview text, and structured body sections",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "subject_line": "string",
+      "preview_text": "string",
+      "body": {
+        "opening_hook": "string",
+        "sections": [
+          {
+            "heading": "string",
+            "content": "string"
+          }
+        ],
+        "key_takeaways": [
+          "string"
+        ],
+        "call_to_action": "string"
+      },
+      "word_count": "number",
+      "voice_tone_applied": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "subject_line": "Why Consistency Beats Perfection in Content",
+      "preview_text": "Discover why regular content wins and how to build lasting momentum.",
+      "body": {
+        "opening_hook": "In content creation, striving for perfection can actually hold you back. The real key? Consistency.",
+        "sections": [
+          {
+            "heading": "Algorithms Reward Regularity",
+            "content": "Major platforms\u2014from YouTube to LinkedIn\u2014are designed to promote users who publish consistently. When you establish a reliable posting schedule, algorithms recognize this and are more likely to boost your content\u2019s visibility. A steady flow of posts signals to the platform that your content is worth sharing."
+          },
+          {
+            "heading": "Build Audience Trust Through Reliability",
+            "content": "Your audience counts on you. By showing up regularly, you set clear expectations and build credibility. Consistent publishing develops a strong relationship with your readers, turning casual visitors into engaged followers who look forward to your updates."
+          },
+          {
+            "heading": "Compound Growth Comes from Volume",
+            "content": "Every piece of content you publish becomes a lasting asset, increasing your chances of being found, shared, and remembered. It\u2019s not only about individual quality\u2014ten good posts will far outperform two \u201cperfect\u201d ones in both reach and impact."
+          },
+          {
+            "heading": "Sustainable Systems for Long-Term Success",
+            "content": "Avoid burnout by building repeatable processes like batching creation sessions and repurposing content for various platforms. Focus on core topics that can be explored across multiple formats, ensuring your output is both manageable and effective."
+          }
+        ],
+        "key_takeaways": [
+          "Consistency leads to algorithmic and audience growth.",
+          "Build systems to make regular content creation sustainable."
+        ],
+        "call_to_action": "Ready to boost your content strategy? Start implementing a schedule, build your system, and set your consistency plan in motion today."
+      },
+      "word_count": 329,
+      "voice_tone_applied": "Professional"
+    },
+    "metadata": {
+      "agent_name": "Newsletter Agent",
+      "timestamp": "2024-06-17T12:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T12:05:28.435118",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "subject_line": "Why Consistency Beats Perfection in Content",
+      "preview_text": "Discover why regular content wins and how to build lasting momentum.",
+      "body": {
+        "opening_hook": "In content creation, striving for perfection can actually hold you back. The real key? Consistency.",
+        "sections": [
+          {
+            "heading": "Algorithms Reward Regularity",
+            "content": "Major platforms\u2014from YouTube to LinkedIn\u2014are designed to promote users who publish consistently. When you establish a reliable posting schedule, algorithms recognize this and are more likely to boost your content\u2019s visibility. A steady flow of posts signals to the platform that your content is worth sharing."
+          },
+          {
+            "heading": "Build Audience Trust Through Reliability",
+            "content": "Your audience counts on you. By showing up regularly, you set clear expectations and build credibility. Consistent publishing develops a strong relationship with your readers, turning casual visitors into engaged followers who look forward to your updates."
+          },
+          {
+            "heading": "Compound Growth Comes from Volume",
+            "content": "Every piece of content you publish becomes a lasting asset, increasing your chances of being found, shared, and remembered. It\u2019s not only about individual quality\u2014ten good posts will far outperform two \u201cperfect\u201d ones in both reach and impact."
+          },
+          {
+            "heading": "Sustainable Systems for Long-Term Success",
+            "content": "Avoid burnout by building repeatable processes like batching creation sessions and repurposing content for various platforms. Focus on core topics that can be explored across multiple formats, ensuring your output is both manageable and effective."
+          }
+        ],
+        "key_takeaways": [
+          "Consistency leads to algorithmic and audience growth.",
+          "Build systems to make regular content creation sustainable."
+        ],
+        "call_to_action": "Ready to boost your content strategy? Start implementing a schedule, build your system, and set your consistency plan in motion today."
+      },
+      "word_count": 329,
+      "voice_tone_applied": "Professional"
+    },
+    "metadata": {
+      "agent_name": "Newsletter Agent",
+      "timestamp": "2024-06-17T12:30:00Z"
+    }
+  },
+  "test_passed": true
+}

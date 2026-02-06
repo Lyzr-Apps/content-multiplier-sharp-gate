@@ -1,0 +1,67 @@
+{
+  "agent_name": "LinkedIn Agent",
+  "agent_id": "6985d838e4a384ee3e6c91e4",
+  "agent_purpose": "linkedin_content",
+  "description": "LinkedIn post generator with professional formatting, hooks, and B2B engagement optimization",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "post_content": "string",
+      "character_count": "number",
+      "hook": "string",
+      "hashtags": [
+        "string"
+      ],
+      "call_to_action": "string",
+      "voice_tone_applied": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "post_content": "Is perfection slowing down your content strategy?\n\nIn today\u2019s digital landscape, consistency isn't just important\u2014it\u2019s the key differentiator. \n\nAcross hundreds of content creators, one truth stands out: those who show up regularly\u2014even with imperfect posts\u2014consistently outperform the perfectionists who publish sporadically.\n\nWhy does consistency make such a difference?\n\n1\ufe0f\u20e3 Algorithms reward you. Platforms like LinkedIn and YouTube give better distribution to those who maintain a steady publishing rhythm. The more predictable you are, the more the algorithm works in your favor.\n\n2\ufe0f\u20e3 Trust is built over time. Your audience comes to rely on your cadence. When people know what to expect, they\u2019re more likely to become loyal advocates\u2014not just passive readers.\n\n3\ufe0f\u20e3 Volume fuels growth. Each post is a discoverable asset. Ten good posts will accomplish more than two \"perfect\" ones. More content means more opportunities for engagement, sharing, and ultimately, conversions.\n\nBut here\u2019s the secret: consistency doesn\u2019t mean churning out content without purpose. It means building sustainable systems.\n\nBatch your creation process. Repurpose strong ideas across multiple channels. Focus on core topics you can revisit and expand, maximizing both efficiency and reach.\n\nThe takeaway: Consistent, strategic output creates momentum that perfection alone can\u2019t match.\n\nHow are you building consistency into your content approach this year?\n\n#ContentStrategy #DigitalMarketing #B2B #ContentConsistency",
+      "character_count": 1356,
+      "hook": "Is perfection slowing down your content strategy?\n\nIn today\u2019s digital landscape, consistency isn't just important\u2014it\u2019s the key differentiator.",
+      "hashtags": [
+        "#ContentStrategy",
+        "#DigitalMarketing",
+        "#B2B",
+        "#ContentConsistency"
+      ],
+      "call_to_action": "How are you building consistency into your content approach this year?",
+      "voice_tone_applied": "Professional"
+    },
+    "metadata": {
+      "agent_name": "LinkedIn Agent",
+      "timestamp": "2024-06-19T12:04:33Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T12:05:45.888042",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "post_content": "Is perfection slowing down your content strategy?\n\nIn today\u2019s digital landscape, consistency isn't just important\u2014it\u2019s the key differentiator. \n\nAcross hundreds of content creators, one truth stands out: those who show up regularly\u2014even with imperfect posts\u2014consistently outperform the perfectionists who publish sporadically.\n\nWhy does consistency make such a difference?\n\n1\ufe0f\u20e3 Algorithms reward you. Platforms like LinkedIn and YouTube give better distribution to those who maintain a steady publishing rhythm. The more predictable you are, the more the algorithm works in your favor.\n\n2\ufe0f\u20e3 Trust is built over time. Your audience comes to rely on your cadence. When people know what to expect, they\u2019re more likely to become loyal advocates\u2014not just passive readers.\n\n3\ufe0f\u20e3 Volume fuels growth. Each post is a discoverable asset. Ten good posts will accomplish more than two \"perfect\" ones. More content means more opportunities for engagement, sharing, and ultimately, conversions.\n\nBut here\u2019s the secret: consistency doesn\u2019t mean churning out content without purpose. It means building sustainable systems.\n\nBatch your creation process. Repurpose strong ideas across multiple channels. Focus on core topics you can revisit and expand, maximizing both efficiency and reach.\n\nThe takeaway: Consistent, strategic output creates momentum that perfection alone can\u2019t match.\n\nHow are you building consistency into your content approach this year?\n\n#ContentStrategy #DigitalMarketing #B2B #ContentConsistency",
+      "character_count": 1356,
+      "hook": "Is perfection slowing down your content strategy?\n\nIn today\u2019s digital landscape, consistency isn't just important\u2014it\u2019s the key differentiator.",
+      "hashtags": [
+        "#ContentStrategy",
+        "#DigitalMarketing",
+        "#B2B",
+        "#ContentConsistency"
+      ],
+      "call_to_action": "How are you building consistency into your content approach this year?",
+      "voice_tone_applied": "Professional"
+    },
+    "metadata": {
+      "agent_name": "LinkedIn Agent",
+      "timestamp": "2024-06-19T12:04:33Z"
+    }
+  },
+  "test_passed": true
+}
